@@ -6,16 +6,16 @@
 
 buildNpmPackage rec {
   pname = "netbird-dashboard";
-  version = "2.100.0";
+  version = "2.101.0";
 
   src = fetchFromGitHub {
     owner = "netbirdio";
     repo = "dashboard";
     rev = "v${version}";
-    hash = "sha256-Z69uw1WaLyf909xlqqHILC+dlCbgb8WYkRia/YjMusw=";
+    hash = "sha256-aI3xUKm8FGHEswB4OiT0VEdQDTuB16AkvjXkC0iyPk8=";
   };
 
-  npmDepsHash = "sha256-eDitxGn7HprY5TMHtjHwweTruuxMXtbj3tq4d/k6j24=";
+  npmDepsHash = "sha256-SO5T7cPNx+k+gSVSMIRCIsEYJH0N5be5pWe6Anc6S8w=";
 
   installPhase = ''
     cp -R out $out
